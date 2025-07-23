@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Import Google Font - Inter from Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+body {
+  font-family: 'Inter', sans-serif; /* Apply Inter font globally */
+  /* Base dark background color from the screenshot */
+  background-color: #1a1a2e; /* Corresponds to dark-blue-gray */
+  /* Subtle background pattern from the screenshot */
+  background-image:
+    linear-gradient(45deg, rgba(255, 255, 255, 0.03) 25%, transparent 25%, transparent 75%, rgba(255, 255, 255, 0.03) 75%, rgba(255, 255, 255, 0.03)),
+    linear-gradient(-45deg, rgba(255, 255, 255, 0.03) 25%, transparent 25%, transparent 75%, rgba(255, 255, 255, 0.03) 75%, rgba(255, 255, 255, 0.03));
+  background-size: 40px 40px; /* Size of the repeating pattern */
+  background-position: 0 0;
+  min-height: 100vh; /* Ensure body takes at least full viewport height */
+  color: #d1d5db; /* Default light gray text color for the entire page, corresponds to light-gray */
+}
+
+/* Custom styling for the header search input to match screenshot */
+/* Using Tailwind's @apply directive for consistency and to leverage theme colors */
+.header-search-input {
+    @apply bg-dark-text border-none text-light-gray py-2 px-4 rounded-full text-sm w-[150px]; /* Fixed width as per screenshot */
+}
+.header-search-input::placeholder {
+    @apply text-gray-400; /* Using a standard Tailwind gray for placeholder */
+}
